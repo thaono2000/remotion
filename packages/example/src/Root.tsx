@@ -1,3 +1,4 @@
+/* eslint-disable @remotion/valid-composition-and-folder-name */
 import {alias} from 'lib/alias';
 import React, {useCallback, useMemo} from 'react';
 import {
@@ -62,6 +63,8 @@ import {
 	HlsMediaVideoMuted,
 	HlsMediaVideoTrimmed,
 } from './Hls/HlsMediaVideo';
+import {WWIYoutube30s} from './WWI/WWIYoutube30s';
+import {SC01} from './episode-01/scenes/SC01';
 import {
 	HOUR_LONG_TIMELINE_DURATION_IN_FRAMES,
 	HOUR_LONG_TIMELINE_FPS,
@@ -453,6 +456,22 @@ export const Index: React.FC = () => {
 
 	return (
 		<>
+			<Composition
+				id="WWI_EP1_SC01"
+				component={SC01}
+				durationInFrames={1050}
+				fps={30}
+				width={1920}
+				height={1080}
+			/>
+			<Composition
+				id="WWI_YOUTUBE_30S"
+				component={WWIYoutube30s}
+				durationInFrames={900}
+				fps={30}
+				width={1920}
+				height={1080}
+			/>
 			<Composition
 				id="AnimatedBarChart"
 				component={BarChart}
